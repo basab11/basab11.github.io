@@ -269,6 +269,7 @@
    The Proof and the Warning does. The pair then shares the one rule. */
 .kv__sources:has(+ .kv__sources) { margin-bottom: 0; }
 .kv__sources + .kv__sources { margin-top: 0.75rem; padding-top: 0; border-top: 0; }
+.kv__sources { overflow-wrap: break-word; }
 
 /* --- the thumbs-up ------------------------------------------------------- */
 /* Ships disabled and silent. assets/js/react.js enables it, and the running
