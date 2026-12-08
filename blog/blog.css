@@ -393,3 +393,24 @@
   outline: 2px solid var(--flag);
   outline-offset: 3px;
 }
+
+/* --- table --------------------------------------------------------------- */
+/* A post may carry a small table. It holds to the text column and uses the
+   same hairline as the sources. */
+.kv__table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.35em;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.kv__table th,
+.kv__table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.5rem 0.6rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.kv__table thead th { border-top: 1px solid var(--hairline); }
