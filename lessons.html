@@ -311,6 +311,12 @@ function caption(s){
   return esc(s).replace(/\*([^*\n]+)\*/g, '<strong>$1</strong>');
 }
 
+function stripRepeatedTitle(caption, title){
+  const head = '*' + title + '*';
+  if (caption.startsWith(head + '\n')) return caption.slice(head.length + 1);
+  return caption;
+}
+
 function render(){
   if(!lessons.length){
     root.innerHTML='<div class="lesson-empty">Lessons will appear here soon.</div>'; hint.textContent=''; return;
@@ -324,7 +330,7 @@ function render(){
       '<div class="lesson-body">'+
         '<div class="lesson-meta"><span class="lesson-date">'+fmt(it.date)+'</span><span class="lesson-count">'+(idx+1)+' of '+lessons.length+'</span></div>'+
         '<h2 class="lesson-title">'+esc(it.title)+'</h2>'+
-        '<div class="lesson-caption">'+caption(it.caption)+'</div>'+
+        '<div class="lesson-caption">'+caption(stripRepeatedTitle(it.caption, it.title))+'</div>'+
       '</div>'+
     '</div>'+
     '<div class="lesson-nav">'+
