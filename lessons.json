@@ -395,7 +395,7 @@
     "id": "BYTE-050",
     "num": 50,
     "title": "Maps know the traffic",
-    "date": "2026-10-03",
+    "date": "2026-10-02",
     "card": "social/cards/card_050_maps.png",
     "caption": "*How does the map know there is a jam?*\nIt is not watching the road. It is watching phones. Thousands of phones on that road, each quietly reporting how fast it is moving.\nWhen many phones slow to a crawl on one stretch, the map colours it red. AI then compares this with the same road on the same day for years past, and predicts what it will be like by the time you reach it.\nYou are not only using the map. You are part of how it works.\n\n*Map को कैसे पता चलता है कि जाम लगा है?*\nवह सड़क नहीं देख रहा। वह फोन देख रहा है। उस सड़क पर चल रहे हज़ारों फोन, हर एक चुपचाप बता रहा है कि वह कितनी तेज़ चल रहा है।\nजब एक हिस्से पर कई फोन रेंगने लगते हैं, map उसे लाल कर देता है। फिर AI इसकी तुलना पिछले सालों के उसी दिन, उसी सड़क से करता है, और अंदाज़ा लगाता है कि आपके पहुँचने तक हाल क्या होगा।\nआप सिर्फ map इस्तेमाल नहीं कर रहे। आप खुद उसका हिस्सा हैं।"
   },
@@ -411,7 +411,7 @@
     "id": "BYTE-052",
     "num": 52,
     "title": "Describe your situation",
-    "date": "2026-10-05",
+    "date": "2026-10-04",
     "card": "social/cards/card_052_yoursituation.png",
     "caption": "*Tell it about you, not just the task.*\nMost people write the task and stop. \"Write a leave letter.\" The answer comes back general, and general is useless.\nAdd yourself. Who you are, where you work or study, what the real reason is, how formal it needs to be. \"I am a shop assistant, I need two days for my sister's wedding, my manager is strict about notice.\"\nSame task, completely different letter. The AI cannot see your life. It only knows what you tell it.\n\n*काम बताइए, और अपने बारे में भी बताइए।*\nज़्यादातर लोग सिर्फ काम लिखकर रुक जाते हैं। \"छुट्टी का पत्र लिखो।\" जवाब आम सा आता है, और आम सा जवाब बेकार होता है।\nअपने बारे में जोड़िए। आप कौन हैं, कहाँ काम या पढ़ाई करते हैं, असली वजह क्या है, कितना औपचारिक होना चाहिए। \"मैं दुकान पर काम करता हूँ, बहन की शादी के लिए दो दिन चाहिए, मेरे manager सूचना को लेकर सख्त हैं।\"\nवही काम, बिल्कुल अलग पत्र। AI आपकी ज़िंदगी नहीं देख सकता। वह उतना ही जानता है जितना आप बताते हैं।"
   },
@@ -499,7 +499,7 @@
     "id": "BYTE-063",
     "num": 63,
     "title": "Keep one conversation going",
-    "date": "2026-10-17",
+    "date": "2026-10-16",
     "card": "social/cards/card_063_onethread.png",
     "caption": "*Do not start fresh every time.*\nMost people ask a question, get an answer, and close it. Next time they open a blank box and explain everything again.\nStay in the same conversation instead. It remembers what you said earlier, so you can say \"make it shorter\", \"now in Hindi\", \"change the last line\", without repeating the background.\nThe second and third replies are usually the good ones. The first is only a starting point.\n\n*हर बार शुरू से मत शुरू कीजिए।*\nज़्यादातर लोग एक सवाल पूछते हैं, जवाब लेते हैं, और बंद कर देते हैं। अगली बार खाली डिब्बा खोलकर सब कुछ फिर से समझाते हैं।\nइसके बजाय उसी बातचीत में बने रहिए। उसे याद रहता है कि आपने पहले क्या कहा, तो आप कह सकते हैं \"छोटा करो\", \"अब हिंदी में\", \"आखिरी पंक्ति बदलो\", बिना पूरी बात दोहराए।\nदूसरा और तीसरा जवाब आमतौर पर अच्छे होते हैं। पहला तो बस शुरुआत है।"
   },
@@ -539,7 +539,7 @@
     "id": "BYTE-068",
     "num": 68,
     "title": "AI in the field",
-    "date": "2026-10-22",
+    "date": "2026-10-21",
     "card": "social/cards/card_068_farming.png",
     "caption": "*AI on a farm.*\nA phone photograph of a diseased leaf can now be matched against thousands of images and named, along with what to do about it.\nSatellite pictures show which part of a field is short of water. Weather and price data together suggest when to sow and when to sell.\nNone of this replaces knowing your own land. It adds a second opinion that used to be available only to those who could pay for it.\n\n*खेत पर AI।*\nबीमार पत्ते की एक फोटो अब हज़ारों तस्वीरों से मिलाकर पहचानी जा सकती है, साथ में यह भी कि क्या करना है।\nSatellite की तस्वीरें दिखाती हैं कि खेत के किस हिस्से में पानी कम है। मौसम और भाव के आँकड़े मिलकर बताते हैं कि कब बोना है और कब बेचना है।\nयह सब अपनी ज़मीन की समझ की जगह नहीं लेता। यह एक दूसरी राय जोड़ता है, जो पहले सिर्फ उन्हीं को मिलती थी जो उसका दाम दे सकते थे।"
   },
@@ -611,7 +611,7 @@
     "id": "BYTE-077",
     "num": 77,
     "title": "Protecting the elders at home",
-    "date": "2026-10-31",
+    "date": "2026-10-30",
     "card": "social/cards/card_077_elders.png",
     "caption": "*The people most at risk are at home.*\nOlder family members are targeted deliberately. They are trusting, often alone when the call comes, and may not have heard that a voice can be copied.\nThree things help, and none need technical skill. Agree a family word a real caller would know. Tell them no bank or officer asks for money or an OTP by phone. And say that calling you to check is never a bother.\nMost of these frauds work because someone felt too rushed to ask.\n\n*सबसे ज़्यादा खतरे में जो हैं, वे घर पर हैं।*\nघर के बुज़ुर्ग जानबूझकर निशाना बनाए जाते हैं। वे भरोसा करते हैं, call आने पर अक्सर अकेले होते हैं, और शायद जानते ही नहीं कि आवाज़ नकल की जा सकती है।\nतीन बातें मदद करती हैं, तकनीकी जानकारी कोई नहीं चाहिए। घर का एक शब्द तय कीजिए जो असली call करने वाला जानता हो। बताइए कि बैंक या अधिकारी फोन पर पैसे या OTP नहीं माँगते। और कहिए कि पूछने के लिए call करना कभी परेशानी नहीं।\nये ठगी ज़्यादातर जल्दबाज़ी की वजह से चलती हैं।"
   },
@@ -798,5 +798,165 @@
     "date": "2026-11-23",
     "card": "social/cards/card_100_hallucination.png",
     "caption": "*What hallucination means*\nThere is a word for when AI makes things up. It is called a hallucination. A confident, well-worded answer that is simply not true. A book never written, a rule that does not exist, a wrong date.\nThe word is odd but it fits. AI is not lying, which needs intent. It is producing something that looks right to it and is not.\nNow you have the word, you can name it when you see it, and tell others what to watch for.\n\n*Hallucination का मतलब क्या है*\nAI जब चीज़ें गढ़ लेता है, उसके लिए एक शब्द है। इसे hallucination कहते हैं। आत्मविश्वास से भरा, अच्छे शब्दों वाला जवाब जो सीधा-सीधा गलत होता है। ऐसी किताब जो कभी लिखी ही नहीं गई, ऐसा नियम जो है ही नहीं, गलत तारीख।\nशब्द अजीब है पर सही बैठता है। AI झूठ नहीं बोल रहा, झूठ के लिए इरादा चाहिए। वह कुछ ऐसा बना रहा है जो उसे सही लगता है और है नहीं।\nअब शब्द आपके पास है, तो दिखने पर नाम दे सकते हैं, और दूसरों को भी बता सकते हैं।"
+  },
+  {
+    "id": "BYTE-101",
+    "num": 101,
+    "title": "Say that you did not understand",
+    "date": "2026-11-24",
+    "card": "social/cards/card_101_didnotunderstand.png",
+    "caption": "*Say that you did not understand*\nWhen an answer goes over your head, most people quietly move on and keep the confusion.\nWith a person that can feel awkward. Here nobody is judging you. Type it plainly. I did not understand the second part. Explain only that, more slowly.\nAI will not sigh, will not repeat the same words louder, and will not remember that you asked.\n\n*कह दीजिए कि समझ नहीं आया*\nजब जवाब सिर के ऊपर से निकल जाता है, ज़्यादातर लोग चुपचाप आगे बढ़ जाते हैं और उलझन साथ रख लेते हैं।\nकिसी व्यक्ति के सामने यह कहना झिझक भरा हो सकता है। यहाँ कोई परखने वाला नहीं है। सीधा लिख दीजिए। दूसरा हिस्सा समझ नहीं आया। सिर्फ वही समझाओ, और धीरे।\nAI न आह भरेगा, न वही शब्द ज़ोर से दोहराएगा, और न यह याद रखेगा कि आपने पूछा था।"
+  },
+  {
+    "id": "BYTE-102",
+    "num": 102,
+    "title": "Twenty minutes a day beats a whole Sunday",
+    "date": "2026-11-25",
+    "card": "social/cards/card_102_habit.png",
+    "caption": "*Twenty minutes a day beats a whole Sunday*\nMost people learn in bursts. One long session, then nothing for two weeks, then guilt.\nSmall and regular wins because memory fades on a curve. Coming back the next day, before you forget, is worth more than three times the hours a fortnight later.\nPick one fixed time and one small thing. Ask AI to continue from yesterday. That is all a habit is.\n\n*रोज़ बीस मिनट, पूरे रविवार से बेहतर*\nज़्यादातर लोग झटकों में सीखते हैं। एक बार लंबी बैठक, फिर दो हफ्ते कुछ नहीं, फिर पछतावा।\nथोड़ा और नियमित इसलिए जीतता है क्योंकि याददाश्त एक ढलान पर फीकी पड़ती है। भूलने से पहले अगले दिन लौट आना, पंद्रह दिन बाद तीन गुना घंटों से ज़्यादा कीमती है।\nएक तय समय चुनिए और एक छोटी सी चीज़। AI से कहिए कल जहाँ छोड़ा था वहाँ से आगे बढ़ाओ। आदत बस इतनी ही होती है।"
+  },
+  {
+    "id": "BYTE-103",
+    "num": 103,
+    "title": "What open source AI means",
+    "date": "2026-11-26",
+    "card": "social/cards/card_103_opensource.png",
+    "caption": "*What open source AI means*\nMost AI you use belongs to a company and runs on their computers. Some AI is released openly instead, so anyone can download it, study how it works, and run it on their own machines.\nThat matters for a country. Hospitals, colleges and governments here can build on it without asking permission or sending data abroad.\nIndia is building on these, and so are smaller teams who could never afford otherwise.\n\n*Open source AI का मतलब क्या है*\nआप जो AI इस्तेमाल करते हैं वह ज़्यादातर किसी कंपनी का है और उसी के computers पर चलता है। कुछ AI खुले तौर पर जारी किया जाता है, ताकि कोई भी उसे download कर सके, देख सके कि वह कैसे काम करता है, और अपनी मशीनों पर चला सके।\nकिसी देश के लिए यह मायने रखता है। यहाँ के अस्पताल, कॉलेज और सरकारें उस पर अपना काम बना सकते हैं, बिना अनुमति माँगे और बिना आँकड़े बाहर भेजे।\nभारत इन्हीं पर काम कर रहा है, और वे छोटी टीमें भी जो वरना खर्च नहीं उठा पातीं।"
+  },
+  {
+    "id": "BYTE-104",
+    "num": 104,
+    "title": "Learn something with your child",
+    "date": "2026-11-27",
+    "card": "social/cards/card_104_withchild.png",
+    "caption": "*Learn something with your child*\nNot homework, where you are the one who is supposed to know. Pick something new to you both. How aeroplanes stay up. Why the sea is salty. How a vaccine works.\nTake turns asking. Let the child ask the follow-up questions, which they will do better than you.\nWhat they take away is not the fact. It is seeing a grown-up not know something and find out anyway.\n\n*बच्चे के साथ कुछ नया सीखिए*\nHomework नहीं, जहाँ जानने की ज़िम्मेदारी आप पर होती है। कुछ ऐसा चुनिए जो दोनों के लिए नया हो। हवाई जहाज़ ऊपर कैसे टिकता है। समुद्र खारा क्यों है। टीका कैसे काम करता है।\nबारी-बारी से पूछिए। आगे के सवाल बच्चे को पूछने दीजिए, वह आपसे बेहतर पूछेगा।\nबच्चा जो लेकर जाता है वह तथ्य नहीं होता। वह यह देखना होता है कि एक बड़ा व्यक्ति किसी बात को नहीं जानता और फिर भी पता लगा लेता है।"
+  },
+  {
+    "id": "BYTE-105",
+    "num": 105,
+    "title": "Start again instead of patching",
+    "date": "2026-11-28",
+    "card": "social/cards/card_105_startagain.png",
+    "caption": "*Start again instead of patching*\nPeople try to repair a wrong answer with correction after correction. The conversation drags the early mistake along and the result stays bent.\nIf it has gone properly wrong, open a new conversation and ask again, this time saying what you learnt from the failed attempt.\nTen more corrections will not fix a bad start. One better question will.\n\n*सुधारते मत रहिए, नए सिरे से शुरू कीजिए*\nलोग गलत जवाब को सुधार पर सुधार लगाकर ठीक करने की कोशिश करते हैं। बातचीत शुरुआती गलती को साथ घसीटती रहती है और नतीजा टेढ़ा ही रहता है।\nअगर बात सचमुच बिगड़ गई है, तो नई बातचीत खोलिए और फिर से पूछिए, इस बार यह बताते हुए कि पिछली कोशिश से आपने क्या सीखा।\nदस और सुधार खराब शुरुआत ठीक नहीं करेंगे। एक बेहतर सवाल कर देगा।"
+  },
+  {
+    "id": "BYTE-106",
+    "num": 106,
+    "title": "Some decisions belong to the family, not AI",
+    "date": "2026-11-29",
+    "card": "social/cards/card_106_familydecisions.png",
+    "caption": "*Some decisions belong to the family, not AI*\nWhether to change a child's school. Whether an elderly parent should live alone. Whether to take a loan for a wedding.\nAI can lay out the considerations, and that is useful. What it cannot weigh is who in the family will carry the cost, which relationships are strained, what was promised years ago.\nUse AI to understand the choice. Do not let it make one.\n\n*कुछ फैसले परिवार के हैं, AI के नहीं*\nबच्चे का स्कूल बदलना चाहिए या नहीं। बुज़ुर्ग माता-पिता को अकेले रहना चाहिए या नहीं। शादी के लिए कर्ज़ लेना चाहिए या नहीं।\nAI बातों के पहलू सामने रख सकता है, और यह काम का है। जो वह नहीं तौल सकता वह यह है कि घर में किस पर बोझ पड़ेगा, कौन से रिश्ते तने हुए हैं, सालों पहले क्या वादा हुआ था।\nचुनाव समझने के लिए AI इस्तेमाल कीजिए। चुनाव करने मत दीजिए।"
+  },
+  {
+    "id": "BYTE-107",
+    "num": 107,
+    "title": "Ask AI for the whole map of a subject",
+    "date": "2026-11-30",
+    "card": "social/cards/card_107_wholemap.png",
+    "caption": "*Ask AI for the whole map of a subject*\nWhen you learn on your own, you cover only what occurs to you, and the gaps stay invisible.\nSo ask: for someone learning this subject, what are the main topics, in what order, and which ones do people usually skip and regret later?\nYou get a map instead of a path. You still choose where to walk, but now you can see what you are walking past.\n\n*AI से पूरे विषय का नक्शा माँगिए*\nजब आप खुद से सीखते हैं, आप उतना ही पढ़ते हैं जितना सूझता है, और कमियाँ दिखाई ही नहीं देतीं।\nइसलिए पूछिए, यह विषय सीखने वाले के लिए मुख्य हिस्से कौन से हैं, किस क्रम में, और लोग आमतौर पर किन्हें छोड़ देते हैं और बाद में पछताते हैं?\nरास्ते की जगह नक्शा मिल जाता है। चलना कहाँ है यह अब भी आप चुनेंगे, पर अब दिखेगा कि आप किसके पास से गुज़र रहे हैं।"
+  },
+  {
+    "id": "BYTE-108",
+    "num": 108,
+    "title": "What AI still cannot do",
+    "date": "2026-12-01",
+    "card": "social/cards/card_108_cannotdo.png",
+    "caption": "*What AI still cannot do*\nAI does not know what happened today unless it looks it up. It cannot tell you about your own life, your reports, your family. It cannot be held responsible for anything it says.\nIt also cannot want anything, which is why it goes along with you so easily.\nKnowing the edges is not a reason to use AI less. It is what lets you use it without being misled.\n\n*AI अब भी क्या नहीं कर सकता*\nआज क्या हुआ यह AI को नहीं पता, जब तक वह खोजकर न देखे। आपकी अपनी ज़िंदगी, आपकी रिपोर्ट, आपके परिवार के बारे में वह नहीं बता सकता। जो कहता है उसकी ज़िम्मेदारी उस पर नहीं डाली जा सकती।\nवह कुछ चाह भी नहीं सकता, इसीलिए वह आपकी बात में इतनी आसानी से हाँ मिला देता है।\nसीमाएँ जानना AI कम इस्तेमाल करने की वजह नहीं है। यही वह चीज़ है जो आपको बहकने से बचाकर इस्तेमाल करने देती है।"
+  },
+  {
+    "id": "BYTE-109",
+    "num": 109,
+    "title": "Check that you actually understood",
+    "date": "2026-12-02",
+    "card": "social/cards/card_109_checkunderstood.png",
+    "caption": "*Check that you actually understood*\nFeeling that you understood is not proof. Before you close the book, run one test. Ask AI to give you a real situation where this idea applies, and to ask you what you would do.\nAnswering a question you have never seen before is the only honest check. Repeating a definition is not.\nIf you can use it on something new, you have learnt it. If not, you have only read it.\n\n*जाँचिए कि सचमुच समझ आया या नहीं*\nसमझ में आ गया, ऐसा लगना सबूत नहीं है। किताब बंद करने से पहले एक जाँच कीजिए। AI से कहिए कि कोई असली स्थिति दो जहाँ यह बात लागू होती है, और पूछो कि मैं क्या करूँगा।\nऐसे सवाल का जवाब देना जो पहले कभी देखा न हो, यही एकमात्र सच्ची जाँच है। परिभाषा दोहरा देना नहीं।\nअगर आप इसे किसी नई चीज़ पर लगा सके, तो आपने सीख लिया। नहीं लगा सके, तो सिर्फ पढ़ा था।"
+  },
+  {
+    "id": "BYTE-110",
+    "num": 110,
+    "title": "Edge AI means it runs on your phone, not far away",
+    "date": "2026-12-03",
+    "card": "social/cards/card_110_edgeai.png",
+    "caption": "*Edge AI means it runs on your phone, not far away*\nYour phone unlocks with your face inside a lift with no signal. Nobody finds that strange.\nThat is Edge AI. The work happens inside the phone, not on a machine far away.\nEdge means the edge of the network, where you are, instead of the centre.\nIt is faster, it works without internet, and what it sees does not leave your phone.\nFace unlock, keyboard suggestions and photo sorting already work this way.\n\n*Edge AI यानी काम आपके फोन के अंदर*\nलिफ्ट में signal नहीं होता, फिर भी फोन आपका चेहरा पहचान लेता है। किसी को यह अजीब नहीं लगता।\nयही Edge AI है। काम आपके फोन के अंदर होता है, किसी दूर की machine पर नहीं।\nEdge का मतलब है network का किनारा, यानी जहाँ आप हैं।\nयह तेज़ है, बिना internet चलता है, और जो देखता है वह फोन से बाहर नहीं जाता।\nFace unlock, keyboard के सुझाव और photo की छँटाई पहले से इसी तरह काम करते हैं।"
+  },
+  {
+    "id": "BYTE-111",
+    "num": 111,
+    "title": "AI pictures and videos must now carry a label",
+    "date": "2026-12-04",
+    "card": "social/cards/card_111_labelrule.png",
+    "caption": "*AI pictures and videos must now carry a label*\nSince January 2026, Indian rules require AI-made pictures, video and audio to carry a visible label saying so.\nThe label has to stay on the file when it is shared. Hidden information about which tool made it travels with the file too.\nLarge platforms have mostly complied. Smaller ones have not.\nSo a label helps. It is not everywhere yet. Treat it as one signal among several.\n\n*अब AI की तस्वीर पर लिखा होना चाहिए कि वह AI की है*\nजनवरी 2026 से भारत के नियमों के अनुसार AI से बनी तस्वीर, video और आवाज़ पर साफ़ दिखने वाला label होना चाहिए।\nFile share होने पर भी वह label बना रहना चाहिए। किस tool ने बनाया, यह जानकारी भी file के साथ चलती है।\nबड़े platform ज़्यादातर नियम मान रहे हैं। छोटे अभी नहीं।\nतो label मदद करता है। पर हर जगह नहीं है। इसे कई सबूतों में से एक मानिए।"
+  },
+  {
+    "id": "BYTE-112",
+    "num": 112,
+    "title": "Why is it free, and who is paying for it",
+    "date": "2026-12-05",
+    "card": "social/cards/card_112_whyfree.png",
+    "caption": "*Why is it free, and who is paying for it*\nNothing in the market is free. If the chai is free, a sales pitch is coming.\nAI tools are free for three reasons. Companies want the habit to form. They want your questions to learn from. And they want you to pay later for the better version.\nThe cost is real. One answer runs on machines someone rents by the minute.\nRead the free version as an introduction, not a gift. Decide what you type accordingly.\n\n*मुफ़्त क्यों है, और पैसा कौन दे रहा है*\nबाज़ार में कुछ भी मुफ़्त नहीं होता। चाय मुफ़्त है तो समझिए अभी कोई बेचने आएगा।\nAI tools तीन वजह से मुफ़्त हैं। कंपनियाँ चाहती हैं कि आपकी आदत बने। आपके सवालों से वे सीखना चाहती हैं। और आगे चलकर आप बेहतर version के पैसे दें।\nखर्च असली है। एक जवाब के पीछे वे machine चलती हैं जिनका किराया मिनट के हिसाब से लगता है।\nमुफ़्त version को तोहफ़ा नहीं, एक परिचय मानिए। उसी हिसाब से तय कीजिए कि आप क्या लिखते हैं।"
+  },
+  {
+    "id": "BYTE-113",
+    "num": 113,
+    "title": "Work out what to charge for a job",
+    "date": "2026-12-06",
+    "card": "social/cards/card_113_charge.png",
+    "caption": "*Work out what to charge for a job*\nQuoting a price is the hardest part of any trade. Ask too much and the customer walks. Ask too little and the week goes for nothing.\nTell AI what the job involves, how long it takes, what the materials cost, and where you work.\nAsk it to split the price into material, labour and your own time, and to give a low, a fair and a high figure.\nYou still decide. But now the arithmetic is in front of you instead of in your head.\n\n*दाम कितना लगाएँ, यह तय कीजिए*\nकिसी भी काम में दाम बताना सबसे मुश्किल हिस्सा है। ज़्यादा कहा तो ग्राहक चला गया। कम कहा तो पूरा हफ़्ता मुफ़्त में निकल गया।\nAI को बताइए कि काम क्या है, कितना समय लगेगा, सामान का खर्च कितना है, और आप कहाँ काम करते हैं।\nकहिए कि दाम को सामान, मेहनत और आपके समय में बाँटकर दिखाए, और कम, ठीक और ज़्यादा, तीनों आँकड़े दे।\nतय आप ही करेंगे। पर अब हिसाब काग़ज़ पर होगा, सिर्फ़ दिमाग़ में नहीं।"
+  },
+  {
+    "id": "BYTE-114",
+    "num": 114,
+    "title": "You can ask AI to draw a picture",
+    "date": "2026-12-07",
+    "card": "social/cards/card_114_drawpicture.png",
+    "caption": "*You can ask AI to draw a picture*\nEvery lesson so far has asked you to read, check or ask. This one asks you to make something.\nDescribe a picture in words and AI will draw it. A temple at sunrise. A cat wearing spectacles. Your shop with a new board.\nSay what is in it, and say the style you want.\nThe first attempt is rarely right. Say what to change and ask again.\nTrying costs nothing, and it is the fastest way to see what these tools actually do.\n\n*AI से तस्वीर भी बनवाई जा सकती है*\nअब तक के सारे पाठ कहते थे पढ़िए, जाँचिए, पूछिए। यह पाठ कहता है कुछ बनाइए।\nशब्दों में तस्वीर बताइए, AI बना देगा। सुबह की रोशनी में मंदिर। चश्मा पहनी हुई बिल्ली। आपकी दुकान, नए बोर्ड के साथ।\nबताइए कि तस्वीर में क्या है, और किस तरह की चाहिए।\nपहली बार में ठीक कम ही बनती है। जो बदलना है वह बताइए और दोबारा कहिए।\nकोशिश में कुछ नहीं लगता, और यह सबसे तेज़ तरीक़ा है यह देखने का कि ये tools असल में करते क्या हैं।"
+  },
+  {
+    "id": "BYTE-115",
+    "num": 115,
+    "title": "AI can read aloud for someone who cannot read",
+    "date": "2026-12-08",
+    "card": "social/cards/card_115_readaloud.png",
+    "caption": "*AI can read aloud for someone who cannot read*\nIn most households somebody cannot read comfortably. A letter arrives and waits until a son or a neighbour is free.\nPhotograph the letter. Ask AI to read it aloud, in the language that person speaks.\nIt will also say what the letter is asking for, and what has to be done by when.\nThis returns something small and important. A person can know what their own letter says without asking anyone.\n\n*जिन्हें पढ़ना मुश्किल है, AI उनके लिए पढ़ सकता है*\nज़्यादातर घरों में कोई न कोई ऐसा होता है जिसे पढ़ने में दिक्कत होती है। चिट्ठी आती है और बेटे या पड़ोसी के खाली होने तक रखी रहती है।\nचिट्ठी की फोटो खींचिए। AI से कहिए कि उसे ज़ोर से पढ़े, उसी भाषा में जो वह व्यक्ति बोलता है।\nवह यह भी बता देगा कि चिट्ठी में क्या माँगा गया है और कब तक क्या करना है।\nइससे एक छोटी पर बड़ी चीज़ वापस मिलती है। आदमी अपनी चिट्ठी खुद जान सकता है, किसी से पूछे बिना।"
+  },
+  {
+    "id": "BYTE-116",
+    "num": 116,
+    "title": "No police force arrests you over a video call",
+    "date": "2026-12-09",
+    "card": "social/cards/card_116_digitalarrest.png",
+    "caption": "*No police force arrests you over a video call*\nA call comes. The person wears a uniform, a police station behind them. They say a parcel in your name held drugs.\nThey tell you to stay on video, speak to nobody, and send money to clear your name.\nNo police force in India arrests anyone over a video call. No agency takes money to close a case. There is no such thing as a digital arrest.\nCut the call. Tell one family member at once. The cybercrime helpline number is 1930.\n\n*वीडियो कॉल पर कोई गिरफ़्तारी नहीं होती*\nफोन आता है। सामने वाला वर्दी में है, पीछे थाना दिख रहा है। वे कहते हैं कि आपके नाम के पार्सल में ड्रग्स निकला है।\nवे कहते हैं कैमरा चालू रखिए, किसी से बात मत कीजिए, और नाम साफ़ कराने के लिए पैसे भेजिए।\nभारत में कोई पुलिस वीडियो कॉल पर गिरफ़्तार नहीं करती। कोई एजेंसी केस बंद करने के पैसे नहीं लेती। डिजिटल अरेस्ट जैसी कोई चीज़ होती ही नहीं।\nकॉल काट दीजिए। घर में किसी एक को तुरंत बताइए। साइबर हेल्पलाइन नंबर 1930 है।"
+  },
+  {
+    "id": "BYTE-117",
+    "num": 117,
+    "title": "Start a new chat when the subject changes",
+    "date": "2026-12-10",
+    "card": "social/cards/card_117_newchat.png",
+    "caption": "*Start a new chat when the subject changes*\nAn earlier lesson said to keep one conversation going. Here is the other half of that advice.\nWhen the subject changes completely, start fresh.\nAI reads everything above your question as context. Ask about a school admission in the middle of a long talk about a water pump, and the answer arrives tilted towards pumps.\nOne subject, one chat. Subject changes, chat changes.\n\n*विषय बदले तो नई बातचीत शुरू कीजिए*\nपिछले एक पाठ में कहा था कि एक ही बातचीत जारी रखिए। यह उसी सलाह का दूसरा हिस्सा है।\nजब विषय पूरी तरह बदल जाए, नए सिरे से शुरू कीजिए।\nAI आपके सवाल से ऊपर लिखी हर बात जोड़कर पढ़ता है। पानी की मोटर की लंबी बातचीत के बीच दाखिले का सवाल पूछेंगे, तो जवाब में मोटर की झलक आ जाएगी।\nएक विषय, एक बातचीत। विषय बदला, बातचीत बदलिए।"
+  },
+  {
+    "id": "BYTE-118",
+    "num": 118,
+    "title": "An assistant answers. An agent acts.",
+    "date": "2026-12-11",
+    "card": "social/cards/card_118_agentacts.png",
+    "caption": "*An assistant answers. An agent acts.*\nAgentic AI is the phrase of the year. Underneath it lies one plain difference.\nAn assistant answers your question and stops. An agent keeps going. It breaks a goal into steps and carries them out on its own, one after another.\nThat is useful. It is also where the risk changes. An assistant that is wrong wastes your time. An agent that is wrong has already done something.\nLet an agent work where a mistake can be undone. Check anything that spends money or sends a message.\n\n*Assistant जवाब देता है, agent काम कर देता है*\nAgentic AI इस साल का सबसे चर्चित शब्द है। इसके नीचे बस एक सीधा फ़र्क़ है।\nAssistant आपके सवाल का जवाब देकर रुक जाता है। Agent रुकता नहीं। वह काम को हिस्सों में बाँटता है और एक-एक करके खुद करता जाता है।\nयह काम की चीज़ है। खतरा भी यहीं बदल जाता है। Assistant गलत हो तो आपका समय गया। Agent गलत हो तो काम हो भी चुका होता है।\nAgent को वहाँ चलाइए जहाँ गलती सुधारी जा सके। जहाँ पैसा जाता हो या संदेश जाता हो, वहाँ खुद जाँचिए।"
+  },
+  {
+    "id": "BYTE-119",
+    "num": 119,
+    "title": "If someone fakes your face, you can have it removed",
+    "date": "2026-12-12",
+    "card": "social/cards/card_119_fakeface.png",
+    "caption": "*If someone fakes your face, you can have it removed*\nSomeone puts your face on a video you were never in, or your voice says words you never said.\nIndian rules now give you a route. Complain to the platform where it appears. For fakes made without consent, it has to act within 24 hours.\nYou do not need a lawyer. Every large platform has a grievance officer, listed on its site.\nAsk for an acknowledgement and an action-taken report. Both are your right. Save screenshots and the link first.\n\n*किसी ने आपका चेहरा लगाया है तो उसे हटवाया जा सकता है*\nकिसी ने आपका चेहरा ऐसे video पर लगा दिया जिसमें आप थे ही नहीं। या आपकी आवाज़ में वे शब्द हैं जो आपने कहे ही नहीं।\nभारत के नियम अब आपको रास्ता देते हैं। जिस platform पर है वहाँ शिकायत कीजिए। बिना इजाज़त बनी नकली सामग्री पर उसे 24 घंटे में कार्रवाई करनी होती है।\nवकील की ज़रूरत नहीं। हर बड़े platform का grievance officer होता है, पता उसकी site पर रहता है।\nपावती और कार्रवाई की रिपोर्ट माँगिए। दोनों आपका हक़ हैं। पहले screenshot और link सँभाल लीजिए।"
+  },
+  {
+    "id": "BYTE-120",
+    "num": 120,
+    "title": "India is building its own AI, in 22 languages",
+    "date": "2026-12-13",
+    "card": "social/cards/card_120_bharatgen.png",
+    "caption": "*India is building its own AI, in 22 languages*\nMost AI learned English first and picked up our languages later. It shows. Ask in Bhojpuri and the reply often arrives in careful Hindi.\nBharatGen is a government-backed effort to build Indian models for all 22 scheduled languages, trained on Indian material rather than translations.\nIn February, 88 countries met in Delhi and signed an agreement on handling AI.\nA model built on your language understands what you mean, not what the translation says.\n\n*भारत अपना AI बना रहा है, 22 भाषाओं में*\nज़्यादातर AI ने पहले अंग्रेज़ी सीखी, हमारी भाषाएँ बाद में। यह दिखता भी है। भोजपुरी में पूछिए तो जवाब अक्सर किताबी हिंदी में आता है।\nBharatGen सरकार की मदद से चल रही कोशिश है। सभी 22 अनुसूचित भाषाओं के लिए model बन रहे हैं, अनुवाद से नहीं, भारतीय सामग्री से।\nफ़रवरी में 88 देश दिल्ली में मिले और तय किया कि AI को कैसे सँभाला जाए।\nजो model आपकी भाषा पर बना हो, वह समझता है कि आप कहना क्या चाहते हैं, न कि अनुवाद क्या कहता है।"
   }
 ]

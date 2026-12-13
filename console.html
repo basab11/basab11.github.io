@@ -103,6 +103,21 @@ function maybeFixDates(){
   const n=applyDateFixes();
   if(n>0){ toast(n+" posting dates corrected"); }
 }
+// ---- second one-time date correction (runs once per device, then never again) ----
+const FIXKEY2 = "aishakti_datefix_v2";
+const DATE_FIXES_2 = {"50": "2026-10-02", "52": "2026-10-04", "63": "2026-10-16", "68": "2026-10-21", "77": "2026-10-30", "104": "2026-11-27"};
+function maybeFixDates2(){
+  let done=null;
+  try{ done=localStorage.getItem(FIXKEY2); }catch(e){}
+  if(done) return;
+  let changed=0;
+  for(const n in DATE_FIXES_2){
+    if(posted[n] && posted[n]!==DATE_FIXES_2[n]){ posted[n]=DATE_FIXES_2[n]; changed++; }
+  }
+  if(changed>0){ savePosted(); }
+  try{ localStorage.setItem(FIXKEY2,"done"); }catch(e){}
+  if(changed>0){ toast(changed+" posting dates corrected"); }
+}
 function countPosted(){return Object.keys(posted).length;}
 function firstUnposted(){for(let i=0;i<DATA.length;i++){if(!posted[DATA[i].num])return i;}return -1;}
 function fmtDate(iso){try{return new Date(iso+"T00:00:00").toLocaleDateString(undefined,{day:'numeric',month:'short'});}catch(e){return iso;}}
@@ -176,7 +191,7 @@ document.getElementById('next').onclick=()=>{if(current<DATA.length-1){current++
 document.getElementById('reset').onclick=()=>{if(confirm('Clear all posted marks and start from the first lesson?')){posted={};savePosted();current=0;render();toast('Reset done');}};
 document.getElementById('export').onclick=exportLessons;
 document.getElementById('lightbox').onclick=()=>{document.getElementById('lightbox').style.display='none';};
-loadPosted();maybeFixDates();const f=firstUnposted();current=(f===-1)?0:f;render();
+loadPosted();maybeFixDates();maybeFixDates2();const f=firstUnposted();current=(f===-1)?0:f;render();
 </script>
 </body>
 </html>
