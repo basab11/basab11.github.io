@@ -36,6 +36,7 @@
   .navrow button{background:#fff;border:1px solid var(--line);color:var(--navy);padding:9px 16px;font-size:14px;}
   .navrow button:disabled{opacity:.4;cursor:default;}
   .exportbtn{display:block;width:100%;margin:14px 0 0;background:#0f2547;color:#fff;border-radius:11px;padding:14px;font-size:15px;font-weight:700;}
+  .importbtn{background:#fff;color:var(--navy);border:1.5px solid var(--navy);margin-top:10px;}
   .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;padding:11px 18px;border-radius:24px;font-size:14px;opacity:0;pointer-events:none;transition:all .25s;z-index:50;max-width:90%;text-align:center;}
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
   .grid{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin-top:10px;}
@@ -64,6 +65,8 @@
   </div>
   <div class="grid" id="grid"></div>
   <button id="export" class="exportbtn">Export lessons for the website archive</button>
+  <input type="file" id="importfile" accept=".json,application/json" style="display:none">
+  <button id="import" class="exportbtn importbtn">Restore from an exported file (new phone)</button>
   <p class="foot">On a computer, tap <b>Copy image</b> and paste into WhatsApp Web, then <b>Copy caption</b> and paste. Mark as posted only after it has gone out. The links live in your pinned post, not in each caption.</p>
 </div>
 <div class="toast" id="toast"></div>
@@ -82,6 +85,37 @@ function exportLessons(){
   const blob=new Blob([JSON.stringify(rows,null,2)],{type:'application/json'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ai_shakti_lessons_'+todayStr()+'.json';
   document.body.appendChild(a);a.click();document.body.removeChild(a);toast(rows.length+' lessons exported. File is in Downloads.');
+}
+
+function importLessons(file){
+  const r=new FileReader();
+  r.onerror=function(){toast('Could not read that file');};
+  r.onload=function(){
+    let rows;
+    try{ rows=JSON.parse(r.result); }catch(e){ toast('That file is not a valid export'); return; }
+    if(!Array.isArray(rows)||rows.length===0){ toast('That file is not an AI Shakti export'); return; }
+    const next={}; let bad=0;
+    rows.forEach(function(x){
+      const n=parseInt(x&&x.num,10);
+      const d=(x&&typeof x.date==='string')?x.date.split('T')[0]:'';
+      if(n>0 && /^\d{4}-\d{2}-\d{2}$/.test(d)){ next[n]=d; } else { bad++; }
+    });
+    // apply both known date corrections to whatever file was supplied,
+    // so restoring from an older export cannot reintroduce the wrong dates
+    let mended=0;
+    [DATE_FIXES, DATE_FIXES_2].forEach(function(tbl){
+      for(const n in tbl){ if(next[n] && next[n]!==tbl[n]){ next[n]=tbl[n]; mended++; } }
+    });
+    const got=Object.keys(next).length, have=Object.keys(posted).length;
+    if(got===0){ toast('No usable lessons in that file'); return; }
+    if(!confirm('Restore '+got+' posted lessons from this file?\n\nThis device now has '+have+'. Its marks will be replaced.')) return;
+    posted=next; savePosted();
+    try{ localStorage.setItem(FIXKEY,'done'); localStorage.setItem(FIXKEY2,'done'); }catch(e){}
+    const f=firstUnposted(); current=(f===-1)?0:f;
+    render();
+    toast(got+' lessons restored'+(mended?', '+mended+' dates corrected':'')+(bad?', '+bad+' rows skipped':''));
+  };
+  r.readAsText(file);
 }
 
 // ---- one-time date corrections (runs once per device, then never again) ----
@@ -190,6 +224,8 @@ document.getElementById('prev').onclick=()=>{if(current>0){current--;render();}}
 document.getElementById('next').onclick=()=>{if(current<DATA.length-1){current++;render();}};
 document.getElementById('reset').onclick=()=>{if(confirm('Clear all posted marks and start from the first lesson?')){posted={};savePosted();current=0;render();toast('Reset done');}};
 document.getElementById('export').onclick=exportLessons;
+document.getElementById('import').onclick=function(){document.getElementById('importfile').click();};
+document.getElementById('importfile').onchange=function(e){if(e.target.files&&e.target.files[0]){importLessons(e.target.files[0]);}e.target.value='';};
 document.getElementById('lightbox').onclick=()=>{document.getElementById('lightbox').style.display='none';};
 loadPosted();maybeFixDates();maybeFixDates2();const f=firstUnposted();current=(f===-1)?0:f;render();
 </script>
