@@ -958,5 +958,45 @@
     "date": "2026-12-13",
     "card": "social/cards/card_120_bharatgen.png",
     "caption": "*India is building its own AI, in 22 languages*\nMost AI learned English first and picked up our languages later. It shows. Ask in Bhojpuri and the reply often arrives in careful Hindi.\nBharatGen is a government-backed effort to build Indian models for all 22 scheduled languages, trained on Indian material rather than translations.\nIn February, 88 countries met in Delhi and signed an agreement on handling AI.\nA model built on your language understands what you mean, not what the translation says.\n\n*भारत अपना AI बना रहा है, 22 भाषाओं में*\nज़्यादातर AI ने पहले अंग्रेज़ी सीखी, हमारी भाषाएँ बाद में। यह दिखता भी है। भोजपुरी में पूछिए तो जवाब अक्सर किताबी हिंदी में आता है।\nBharatGen सरकार की मदद से चल रही कोशिश है। सभी 22 अनुसूचित भाषाओं के लिए model बन रहे हैं, अनुवाद से नहीं, भारतीय सामग्री से।\nफ़रवरी में 88 देश दिल्ली में मिले और तय किया कि AI को कैसे सँभाला जाए।\nजो model आपकी भाषा पर बना हो, वह समझता है कि आप कहना क्या चाहते हैं, न कि अनुवाद क्या कहता है।"
+  },
+  {
+    "id": "BYTE-121",
+    "num": 121,
+    "title": "Write to a supplier or a customer",
+    "date": "2026-12-14",
+    "card": "social/cards/card_121_supplier.png",
+    "caption": "*Write to a supplier or a customer*\nSome letters sit unwritten for days. The payment reminder. The polite refusal. The apology for a delay.\nTell AI what happened, who you are writing to, and how the relationship stands. Then say the tone. Firm but not rude. Warm but clear.\nAsk for it short. Four lines beat a full page.\nRead it before sending. Change anything that does not sound like you, because the person at the other end knows how you talk.\n\n*सप्लायर या ग्राहक को चिट्ठी लिखिए*\nकुछ चिट्ठियाँ दिनों तक नहीं लिखी जातीं। पैसे की याद दिलाने वाली। मना करने वाली। देर के लिए खेद वाली।\nAI को बताइए कि हुआ क्या, लिख किसे रहे हैं, और रिश्ता कैसा है। फिर लहजा बताइए। सख़्त पर बदतमीज़ी नहीं। गर्मजोशी पर साफ़।\nछोटा माँगिए। चार लाइन पूरे पन्ने से बेहतर हैं।\nभेजने से पहले पढ़िए। जो आपकी तरह न लगे उसे बदल दीजिए, क्योंकि सामने वाला जानता है कि आप कैसे बोलते हैं।"
+  },
+  {
+    "id": "BYTE-122",
+    "num": 122,
+    "title": "Make a greeting for a festival",
+    "date": "2026-12-15",
+    "card": "social/cards/card_122_greeting.png",
+    "caption": "*Make a greeting for a festival*\nEvery festival, the same forward reaches you from nine people. Same flowers, same letters, same blessing.\nMake your own instead. Tell AI the festival, who it is for, and one real detail. A family name. An old memory. Something from the year gone by.\nAsk for the picture and the words together.\nIt takes four minutes. The person who receives it will know at once that nobody else got the same one.\n\n*त्योहार की बधाई खुद बनाइए*\nहर त्योहार पर वही forward नौ लोगों से आता है। वही फूल, वही अक्षर, वही आशीर्वाद।\nइस बार अपना बनाइए। AI को बताइए कौन सा त्योहार है, किसके लिए है, और एक सच्ची बात। घर का नाम। कोई पुरानी याद। बीते साल की कोई बात।\nतस्वीर और शब्द, दोनों एक साथ माँगिए।\nचार मिनट लगते हैं। पाने वाला पहली नज़र में समझ जाएगा कि यह किसी और को नहीं गया है।"
+  },
+  {
+    "id": "BYTE-123",
+    "num": 123,
+    "title": "What should my child learn now",
+    "date": "2026-12-16",
+    "card": "social/cards/card_123_childlearn.png",
+    "caption": "*What should my child learn now*\nEvery parent is asking it. If AI writes code and drafts letters, what is left for my child.\nNobody knows for certain, and anyone who claims otherwise is selling a course.\nWhat can be said is narrower. Work needing judgement, presence, trust and responsibility is hardest to hand over. Work that only produces text or pictures to a pattern is easiest.\nExplore the question with your child, do not settle it. Ask what a job involves day to day, then let the child say what they make of it.\n\n*बच्चा अब क्या सीखे*\nहर माता-पिता यही पूछ रहे हैं। अगर AI code लिख देता है और चिट्ठी बना देता है, तो बच्चे के लिए बचा क्या।\nपक्का जवाब किसी के पास नहीं है, और जो दावा करे वह course बेच रहा है।\nइतना ज़रूर कहा जा सकता है। जिस काम में समझ, मौजूदगी, भरोसा और ज़िम्मेदारी चाहिए, वह सबसे मुश्किल से हाथ से जाता है। जो काम बस एक ढर्रे पर लिखना या बनाना है, वह सबसे आसानी से।\nसवाल को बच्चे के साथ टटोलिए, तय मत कीजिए। पूछिए कि उस काम में रोज़ होता क्या है, फिर बच्चे को कहने दीजिए।"
+  },
+  {
+    "id": "BYTE-124",
+    "num": 124,
+    "title": "Agree a word only your family knows",
+    "date": "2026-12-17",
+    "card": "social/cards/card_124_codeword.png",
+    "caption": "*Agree a word only your family knows*\nAn earlier lesson warned that a voice on the phone may not be real. Here is what to do about it.\nAgree one word with your family. Not a name, not a birthday. Something nobody could guess, written down nowhere.\nIf a call comes saying a family member is in trouble and needs money now, ask for the word.\nA real relative will know it. A cloned voice will not. It costs one conversation at dinner tonight.\n\n*घर में एक शब्द तय कर लीजिए*\nपिछले एक पाठ में कहा था कि फोन पर आती आवाज़ असली न भी हो सकती है। अब उसका इलाज।\nघर में एक शब्द तय कर लीजिए। न कोई नाम, न जन्मदिन। ऐसा कुछ जो कोई अंदाज़ा न लगा सके और कहीं लिखा न हो।\nअगर फोन आए कि कोई अपना मुसीबत में है और अभी पैसे चाहिए, तो वह शब्द पूछिए।\nअसली रिश्तेदार जानता होगा। नकली आवाज़ नहीं। आज रात खाने पर एक बातचीत, बस इतना ही लगता है।"
+  },
+  {
+    "id": "BYTE-125",
+    "num": 125,
+    "title": "Ask a second AI the same question",
+    "date": "2026-12-18",
+    "card": "social/cards/card_125_secondai.png",
+    "caption": "*Ask a second AI the same question*\nA shopkeeper will always say his cloth is the best in the market. That is why people walk to the next shop.\nDo the same with AI. Put your question to a second tool and compare the two answers.\nWhere both agree, you can usually move on. Where they differ, you have found the spot that needs checking.\nThis takes one extra minute and catches the confident mistakes that are hardest to spot alone.\n\n*वही सवाल दूसरे AI से भी पूछिए*\nदुकानदार हमेशा कहेगा कि उसका कपड़ा बाज़ार में सबसे अच्छा है। इसीलिए लोग अगली दुकान तक जाते हैं।\nAI के साथ भी यही कीजिए। वही सवाल किसी दूसरे tool से पूछिए और दोनों जवाब मिलाइए।\nजहाँ दोनों एक बात कहें, वहाँ आम तौर पर आगे बढ़ा जा सकता है। जहाँ अलग कहें, वहीं जाँच की ज़रूरत है।\nइसमें एक मिनट ज़्यादा लगता है, और वही गलतियाँ पकड़ में आती हैं जो पूरे भरोसे से कही गई हों।"
   }
 ]
