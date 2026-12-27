@@ -103,14 +103,14 @@ function importLessons(file){
     // apply both known date corrections to whatever file was supplied,
     // so restoring from an older export cannot reintroduce the wrong dates
     let mended=0;
-    [DATE_FIXES, DATE_FIXES_2].forEach(function(tbl){
+    [DATE_FIXES, DATE_FIXES_2, DATE_FIXES_3].forEach(function(tbl){
       for(const n in tbl){ if(next[n] && next[n]!==tbl[n]){ next[n]=tbl[n]; mended++; } }
     });
     const got=Object.keys(next).length, have=Object.keys(posted).length;
     if(got===0){ toast('No usable lessons in that file'); return; }
     if(!confirm('Restore '+got+' posted lessons from this file?\n\nThis device now has '+have+'. Its marks will be replaced.')) return;
     posted=next; savePosted();
-    try{ localStorage.setItem(FIXKEY,'done'); localStorage.setItem(FIXKEY2,'done'); }catch(e){}
+    try{ localStorage.setItem(FIXKEY,'done'); localStorage.setItem(FIXKEY2,'done'); localStorage.setItem(FIXKEY3,'done'); }catch(e){}
     const f=firstUnposted(); current=(f===-1)?0:f;
     render();
     toast(got+' lessons restored'+(mended?', '+mended+' dates corrected':'')+(bad?', '+bad+' rows skipped':''));
@@ -150,6 +150,21 @@ function maybeFixDates2(){
   }
   if(changed>0){ savePosted(); }
   try{ localStorage.setItem(FIXKEY2,"done"); }catch(e){}
+  if(changed>0){ toast(changed+" posting dates corrected"); }
+}
+// ---- third one-time date correction (runs once per device, then never again) ----
+const FIXKEY3 = "aishakti_datefix_v3";
+const DATE_FIXES_3 = {"124": "2026-12-17", "129": "2026-12-22"};
+function maybeFixDates3(){
+  let done=null;
+  try{ done=localStorage.getItem(FIXKEY3); }catch(e){}
+  if(done) return;
+  let changed=0;
+  for(const n in DATE_FIXES_3){
+    if(posted[n] && posted[n]!==DATE_FIXES_3[n]){ posted[n]=DATE_FIXES_3[n]; changed++; }
+  }
+  if(changed>0){ savePosted(); }
+  try{ localStorage.setItem(FIXKEY3,"done"); }catch(e){}
   if(changed>0){ toast(changed+" posting dates corrected"); }
 }
 function countPosted(){return Object.keys(posted).length;}
@@ -227,7 +242,7 @@ document.getElementById('export').onclick=exportLessons;
 document.getElementById('import').onclick=function(){document.getElementById('importfile').click();};
 document.getElementById('importfile').onchange=function(e){if(e.target.files&&e.target.files[0]){importLessons(e.target.files[0]);}e.target.value='';};
 document.getElementById('lightbox').onclick=()=>{document.getElementById('lightbox').style.display='none';};
-loadPosted();maybeFixDates();maybeFixDates2();const f=firstUnposted();current=(f===-1)?0:f;render();
+loadPosted();maybeFixDates();maybeFixDates2();maybeFixDates3();const f=firstUnposted();current=(f===-1)?0:f;render();
 </script>
 </body>
 </html>

@@ -998,5 +998,77 @@
     "date": "2026-12-18",
     "card": "social/cards/card_125_secondai.png",
     "caption": "*Ask a second AI the same question*\nA shopkeeper will always say his cloth is the best in the market. That is why people walk to the next shop.\nDo the same with AI. Put your question to a second tool and compare the two answers.\nWhere both agree, you can usually move on. Where they differ, you have found the spot that needs checking.\nThis takes one extra minute and catches the confident mistakes that are hardest to spot alone.\n\n*वही सवाल दूसरे AI से भी पूछिए*\nदुकानदार हमेशा कहेगा कि उसका कपड़ा बाज़ार में सबसे अच्छा है। इसीलिए लोग अगली दुकान तक जाते हैं।\nAI के साथ भी यही कीजिए। वही सवाल किसी दूसरे tool से पूछिए और दोनों जवाब मिलाइए।\nजहाँ दोनों एक बात कहें, वहाँ आम तौर पर आगे बढ़ा जा सकता है। जहाँ अलग कहें, वहीं जाँच की ज़रूरत है।\nइसमें एक मिनट ज़्यादा लगता है, और वही गलतियाँ पकड़ में आती हैं जो पूरे भरोसे से कही गई हों।"
+  },
+  {
+    "id": "BYTE-126",
+    "num": 126,
+    "title": "Multimodal means words, pictures and sound together",
+    "date": "2026-12-19",
+    "card": "social/cards/card_126_multimodal.png",
+    "caption": "*Multimodal means words, pictures and sound together*\nOlder AI could only read what you typed. Showing it a photo was like describing a sunset on the phone.\nMultimodal means one AI handles words, pictures, sound and video together, and moves between them.\nThat is why you can photograph a bill and ask about it, speak instead of typing, or hold up the camera and ask what you are seeing.\nMode means a way of taking information in. Multi means more than one. The word is new. The idea is simply that it now has eyes and ears.\n\n*Multimodal यानी शब्द, तस्वीर और आवाज़, सब एक साथ*\nपुराने AI वही पढ़ सकते थे जो आप लिखते थे। तस्वीर दिखाना ऐसा था जैसे फोन पर डूबते सूरज का हाल सुनाना।\nMultimodal यानी एक ही AI शब्द, तस्वीर, आवाज़ और video, सब सँभालता है और एक से दूसरे पर जाता है।\nइसीलिए बिल की फोटो खींचकर पूछ सकते हैं, लिखने के बजाय बोल सकते हैं, या camera सामने करके पूछ सकते हैं कि यह क्या है।\nMode यानी जानकारी लेने का तरीक़ा। Multi यानी एक से ज़्यादा। शब्द नया है, बात बस इतनी कि अब आँख और कान भी हैं।"
+  },
+  {
+    "id": "BYTE-127",
+    "num": 127,
+    "title": "A missing label does not mean it is real",
+    "date": "2026-12-20",
+    "card": "social/cards/card_127_missinglabel.png",
+    "caption": "*A missing label does not mean it is real*\nThe labelling rule described earlier has a gap worth knowing.\nThe label can be cropped out of a picture. It can disappear when a file is converted. Large platforms apply it, smaller ones often do not. A video made abroad may carry nothing at all.\nSo a label is useful when you see one. Its absence proves nothing.\nThe older checks still matter. Who sent it. Where it first appeared. Whether any source you trust is carrying the same thing.\n\n*Label न दिखे तो इसका मतलब असली नहीं*\nजिस label वाले नियम की बात पहले हुई थी, उसमें एक कमी जानने लायक़ है।\nLabel को तस्वीर से काटा जा सकता है। File का रूप बदलने पर वह हट सकता है। बड़े platform इसे लगा रहे हैं, छोटे अक्सर नहीं। बाहर बना video शायद कुछ भी न दिखाए।\nतो label दिखे तो काम का है। न दिखे तो इससे कुछ साबित नहीं होता।\nपुरानी जाँच अब भी ज़रूरी है। किसने भेजा। पहले कहाँ दिखा। जिस पर आप भरोसा करते हैं, क्या वहाँ भी यही है।"
+  },
+  {
+    "id": "BYTE-128",
+    "num": 128,
+    "title": "The electricity behind every answer",
+    "date": "2026-12-21",
+    "card": "social/cards/card_128_electricity.png",
+    "caption": "*The electricity behind every answer*\nAsk AI one question and somewhere a building full of machines works for a second on your behalf. That building needs power, and water to stay cool.\nThis has become one of the larger arguments about AI. In several countries, ours included, data centres are going up faster than the power to run them.\nIt is also why the free version has limits and the paid one does not.\nNone of this says stop using it. Knowing that an answer has a cost is worth something, even when the bill never reaches you.\n\n*हर जवाब के पीछे बिजली जलती है*\nआप एक सवाल पूछते हैं और कहीं machine से भरी एक इमारत एक पल के लिए आपका काम करती है। उस इमारत को बिजली चाहिए, और ठंडा रखने को पानी।\nAI पर आज की बड़ी बहसों में यह एक है। कई देशों में, अपने यहाँ भी, data centre बिजली के इंतज़ाम से तेज़ बन रहे हैं।\nमुफ़्त version पर हद क्यों है और पैसे वाले पर नहीं, वजह भी यही है।\nइसका मतलब यह नहीं कि इस्तेमाल बंद कीजिए। बस इतना जानिए कि जवाब का खर्च होता है, भले बिल आप तक न आए।"
+  },
+  {
+    "id": "BYTE-129",
+    "num": 129,
+    "title": "Answer an angry customer without losing them",
+    "date": "2026-12-22",
+    "card": "social/cards/card_129_angrycustomer.png",
+    "caption": "*Answer an angry customer without losing them*\nAn angry message arrives at nine at night. The reply you want to send at that moment is never the reply you should send.\nGive AI the complaint and the facts as you know them. Ask for a reply that accepts what is true, explains what happened without excuses, and offers one concrete thing you will do.\nAsk for it short and calm.\nThen wait ten minutes and read it again before sending. AI helps here mostly because it is not angry.\n\n*नाराज़ ग्राहक को जवाब, ग्राहक खोए बिना*\nरात नौ बजे गुस्से वाला संदेश आता है। उस वक़्त जो जवाब भेजने का मन करता है, वही जवाब कभी भेजना नहीं चाहिए।\nAI को शिकायत दीजिए और जितना आप जानते हैं वह सच भी। कहिए कि ऐसा जवाब बनाए जो सही बात मान ले, बहाने के बिना बताए कि हुआ क्या, और एक पक्की बात कहे जो आप करेंगे।\nछोटा और शांत माँगिए।\nफिर दस मिनट रुककर दोबारा पढ़िए, तब भेजिए। AI यहाँ ज़्यादातर इसलिए काम आता है क्योंकि वह नाराज़ नहीं है।"
+  },
+  {
+    "id": "BYTE-130",
+    "num": 130,
+    "title": "Ask AI for a bedtime story in your own language",
+    "date": "2026-12-23",
+    "card": "social/cards/card_130_bedtimestory.png",
+    "caption": "*Ask AI for a bedtime story in your own language*\nChildren ask for a story at the exact moment every adult has run out of them.\nAsk AI for a short story in your language, with your child's name in it, about something that happened that day. The lost slipper. The crow on the balcony.\nSay the age, and say you want it short.\nRead it yourself. Change the ending if you like. The story works because it is read in your voice, not because it is well written.\n\n*बच्चे के लिए कहानी, अपनी भाषा में*\nबच्चे कहानी ठीक उसी वक़्त माँगते हैं जब हर बड़े के पास कहानियाँ ख़त्म हो चुकी होती हैं।\nAI से अपनी भाषा में छोटी कहानी माँगिए, जिसमें बच्चे का नाम हो और उस दिन की कोई बात हो। खोई हुई चप्पल। बालकनी वाला कौआ।\nउम्र बता दीजिए, और छोटी कहानी कहिए।\nपढ़िए खुद। अंत बदलना हो तो बदल दीजिए। कहानी इसलिए अच्छी लगती है कि वह आपकी आवाज़ में सुनी गई, इसलिए नहीं कि अच्छी लिखी गई।"
+  },
+  {
+    "id": "BYTE-131",
+    "num": 131,
+    "title": "When grandparents and grandchildren do not share a language",
+    "date": "2026-12-24",
+    "card": "social/cards/card_131_twolanguages.png",
+    "caption": "*When grandparents and grandchildren do not share a language*\nIn many homes the grandmother thinks in Bengali or Bhojpuri and the grandchild answers in English. Both are trying. Neither reaches the other fully.\nPut a phone between them with AI listening. It translates as they speak, both ways, in voice.\nLet the grandmother tell a story about her village. Let the child ask the question they have never managed to ask.\nThe tool is ordinary. What it carries across is not.\n\n*दादी की भाषा और बच्चे की भाषा अलग हो तो*\nकई घरों में दादी बांग्ला या भोजपुरी में सोचती हैं और पोता अंग्रेज़ी में जवाब देता है। कोशिश दोनों करते हैं। पूरी बात किसी तक नहीं पहुँचती।\nउनके बीच फोन रख दीजिए, AI सुनता रहेगा। वह बोलते-बोलते दोनों तरफ़ का अनुवाद कर देता है, आवाज़ में।\nदादी को गाँव की कोई कहानी सुनाने दीजिए। बच्चे को वह सवाल पूछने दीजिए जो वह कभी पूछ नहीं पाया।\nTool मामूली है। जो बात पार जाती है, वह नहीं।"
+  },
+  {
+    "id": "BYTE-132",
+    "num": 132,
+    "title": "The customer care number you searched for may be fake",
+    "date": "2026-12-25",
+    "card": "social/cards/card_132_fakehelpline.png",
+    "caption": "*The customer care number you searched for may be fake*\nA refund is stuck. You search for the company helpline and call the first number shown.\nFraudsters pay to push fake helpline numbers to the top of search results. The person who answers is polite, knows the right words, and asks you to install a screen-sharing app.\nNever install an app a caller asks you to install. No real helpline needs your screen.\nTake the number from the company's own app, your card, your bill or the paperwork. Not from a search.\n\n*सर्च में मिला कस्टमर केयर नंबर नकली हो सकता है*\nपैसा वापस अटका है। कंपनी की helpline खोजते हैं और जो नंबर सबसे ऊपर दिखा, उसी पर फोन कर देते हैं।\nठग पैसे देकर नकली helpline नंबर search में ऊपर लगवाते हैं। फोन उठाने वाला शालीन होता है, सही शब्द जानता है, और कहता है कि screen share वाला app डाल लीजिए।\nजो app कोई फोन करके डलवाए, वह कभी मत डालिए। असली helpline को आपकी screen नहीं चाहिए।\nनंबर कंपनी के app से, कार्ड से, बिल से या छपे काग़ज़ से लीजिए। search से नहीं।"
+  },
+  {
+    "id": "BYTE-133",
+    "num": 133,
+    "title": "Why AI forgets what you told it, and when it remembers",
+    "date": "2026-12-26",
+    "card": "social/cards/card_133_contextwindow.png",
+    "caption": "*Why AI forgets what you told it, and when it remembers*\nYou explain your situation in detail. Forty messages later it asks something you answered first.\nAI reads a fixed amount of text at one time. That span is called the context window. Older parts of a long conversation fall out of view.\nSeparately, some tools now keep a memory between conversations, so your name or work carries over.\nTwo different things. One is how much it sees right now. The other is what it keeps about you. The second can usually be switched off.\n\n*AI भूल क्यों जाता है, और याद कब रखता है*\nआप पूरी बात तफ़सील से समझाते हैं। चालीस संदेश बाद वह वही पूछ बैठता है जो शुरू में बता चुके थे।\nAI एक बार में तय मात्रा में ही पढ़ता है। उस हद को context window कहते हैं। लंबी बातचीत के पुराने हिस्से नज़र से बाहर हो जाते हैं।\nअलग बात यह कि कुछ tools अब बातचीत के बीच भी याद रखते हैं, तो नाम या काम अगली बार तक चला आता है।\nये दो अलग बातें हैं। एक, अभी कितना देख पा रहा है। दूसरी, आपके बारे में क्या रख रहा है।"
+  },
+  {
+    "id": "BYTE-134",
+    "num": 134,
+    "title": "What the new rule does not protect you from",
+    "date": "2026-12-27",
+    "card": "social/cards/card_134_rulegaps.png",
+    "caption": "*What the new rule does not protect you from*\nThe labelling rule covers platforms. It does not cover the person who made the fake.\nIt does not stop the fake being made. It does not stop it spreading on private chats, where no platform is checking. It does not help once a forward has reached ten groups.\nIt gives you a route to removal after the fact. That matters, and it is worth using.\nWhat still protects you is what it always was. Slow down on anything that arrives with urgency attached, and check before passing it on.\n\n*नया नियम किस चीज़ से नहीं बचाता*\nLabel वाला नियम platform पर लागू होता है। नकली बनाने वाले पर नहीं।\nवह बनने से नहीं रोकता। निजी chat में फैलने से नहीं रोकता, जहाँ कोई platform जाँच नहीं करता। और forward दस समूहों तक पहुँच जाने के बाद कुछ नहीं कर सकता।\nवह बाद में हटवाने का रास्ता देता है। यह कम नहीं है, और इसका इस्तेमाल करना चाहिए।\nबचाव अब भी वही है जो हमेशा था। जो चीज़ जल्दबाज़ी के साथ आए उस पर रुकिए, और आगे भेजने से पहले जाँच लीजिए।"
   }
 ]
