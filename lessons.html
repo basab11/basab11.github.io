@@ -312,6 +312,7 @@ function caption(s){
 }
 
 function stripRepeatedTitle(caption, title){
+  if (!caption || !title) return caption || '';
   const head = '*' + title + '*';
   if (caption.startsWith(head + '\n')) return caption.slice(head.length + 1);
   return caption;
